@@ -4,16 +4,15 @@ Hey there! Welcome to the Reseter.css wiki. This wiki is our documentation. We h
 
 ### What is in the wiki?
 
-*   Installation
-*   Usage
+*   [Usage](https://github.com/krishdevdb/reseter.css/wiki/Usage)
     <!-- *   Static HTML & CSS
     *   React
     *   Angular
     *   Vue
     *   Next.js
     *   Nuxt.js -->
-*   Performance
-*   Community
+*   [Performance](https://github.com/krishdevdb/reseter.css/wiki/Performance)
+*   [Community](https://github.com/krishdevdb/reseter.css/wiki/Community)
 
 ### Basics
 This wiki is not meant for any kind of basics, we have all our basics in the [readme](https://github.com/krishdevdb/reseter.css#readme). This is more frequently updated, and contains most guidelines for begginers. In the wiki, we cover all the advanced topics!
