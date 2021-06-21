@@ -1,3 +1,5 @@
+# Reseter.css Wiki
+
 Hey there! Welcome to the Reseter.css wiki. This wiki is our documentation. We have usage guides, performance optimizations and contributing guidelines.
 
 ### What is in the wiki?
