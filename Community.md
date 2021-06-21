@@ -1,3 +1,1 @@
-# Community
-
 Coming Soon
