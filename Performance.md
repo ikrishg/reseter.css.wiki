@@ -10,13 +10,7 @@ Read the documentation here: [purgecss.com](https://purgecss.com/)
 
 As of version 1.1.0, reseter.css is completely minified before export.
 
-### Gzip
-
-As of version 1.1.0, reseter.css is completely gzipped before export.
-
 ### Brotli
-
-To support internet explorer we do not use brotli compression. Brotli browser support is all browsers except Internet Explorer and Opera Mini. Both together have a market share of >5%. This is a guide on enabling that
 
 1. Install [Git](https://git-scm.com/) and [Nodejs](https://nodejs.org/)
 
